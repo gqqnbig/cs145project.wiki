@@ -1,0 +1,18 @@
+开始工作前，确保自己的git仓库是干净的。干净意思是**目前检出的是master分支**，且**工作树变更显示0个文件已更改**。如图。
+
+![](https://user-images.githubusercontent.com/614159/68701269-3fcf9700-053b-11ea-95fb-fba0fa25f383.png)
+
+第二步，拉取（pull）。这一步不应该产生冲突。如果产生冲突，说明哪里不对，可以来问我。
+
+第三步，根据你所做的issue，创建分支（branch）。分支名以issue number加短横开始，后面加简要的表述，以便区分。例如[#2](https://github.com/gqqnbig/cs145project/issues/2)的分支名可以是2-decision-tree；例如[#6](https://github.com/gqqnbig/cs145project/issues/6)的分支名可以是6-other-algorithms。Git的分支名可为中文，但有时候会需要在命令行操作，中文有时候不太好打或显示不出。
+
+![](https://user-images.githubusercontent.com/614159/68702241-4fe87600-053d-11ea-81e0-3212eaf97318.png)
+
+提交代码到本地仓库的时候，TortoiseGit应显示“Git提交->6-other-algorithms”。注：提交的时候同样可以在commit message里写#6，把本次提交和issue 6链接起来。
+
+![](https://user-images.githubusercontent.com/614159/68702457-b53c6700-053d-11ea-9318-6892bb4d74c2.png)
+
+提交一次或多次后，进行推送（push）。推送窗口的本地分支应是你的issue分支，远端要么为空要么和本地分支一样。
+
+![](https://user-images.githubusercontent.com/614159/68702904-74911d80-053e-11ea-8231-ff5f2ad48584.png)
+
