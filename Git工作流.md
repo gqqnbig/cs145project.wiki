@@ -1,6 +1,10 @@
 开始工作前，确保自己的git仓库是干净的。干净意思是**目前检出的是master分支**，且**工作树变更显示0个文件已更改**。如图。
 
 ![](https://user-images.githubusercontent.com/614159/68701269-3fcf9700-053b-11ea-95fb-fba0fa25f383.png)
+在TortoiseGit里检查
+
+![](https://user-images.githubusercontent.com/614159/68717463-b41a3280-055b-11ea-8842-db72446d3d32.png)
+在SmartGit里检查
 
 第二步，拉取（pull）。这一步不应该产生冲突。如果产生冲突，说明哪里不对，可以来问我。
 
