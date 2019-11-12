@@ -7,6 +7,10 @@
 第三步，根据你所做的issue，创建分支（branch）。分支名以issue number加短横开始，后面加简要的描述，以便区分。例如[#2](https://github.com/gqqnbig/cs145project/issues/2)的分支名可以是2-decision-tree；例如[#6](https://github.com/gqqnbig/cs145project/issues/6)的分支名可以是6-other-algorithms。Git的分支名可为中文，但有时候会需要在命令行操作，中文有时候不太好打或显示不出。
 
 ![](https://user-images.githubusercontent.com/614159/68702241-4fe87600-053d-11ea-81e0-3212eaf97318.png)
+在TortoiseGit创建分支
+
+![](https://user-images.githubusercontent.com/614159/68716936-4588a500-055a-11ea-8cd3-6ff0d4813b05.png)
+在SmartGit创建分支
 
 提交代码到本地仓库的时候，TortoiseGit应显示“Git提交->6-other-algorithms”。注：提交的时候同样可以在commit message里写#6，把本次提交和issue 6链接起来。
 
@@ -15,4 +19,7 @@
 提交一次或多次后，进行推送（push）。推送窗口的本地分支应是你的issue分支，远端要么为空要么和本地分支一样。
 
 ![](https://user-images.githubusercontent.com/614159/68702904-74911d80-053e-11ea-8231-ff5f2ad48584.png)
+在TortoiseGit推送分支
 
+![](https://user-images.githubusercontent.com/614159/68717226-0c046980-055b-11ea-8bef-8984054ebb18.png)
+在SmartGit推送分支
