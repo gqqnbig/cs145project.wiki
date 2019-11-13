@@ -8,7 +8,7 @@
 
 第二步，拉取（pull）。这一步不应该产生冲突。如果产生冲突，说明哪里不对，可以来问我。
 
-第三步，根据你所做的issue，创建分支（branch）。分支名以issue number加短横开始，后面加简要的描述，以便区分。例如[#2](https://github.com/gqqnbig/cs145project/issues/2)的分支名可以是2-decision-tree；例如[#6](https://github.com/gqqnbig/cs145project/issues/6)的分支名可以是6-other-algorithms。Git的分支名可为中文，但有时候会需要在命令行操作，中文有时候不太好打或显示不出。
+第三步，根据你所做的issue，创建分支（branch）。分支名简要地描述你所做的issue，以便区分。例如[#2](https://github.com/gqqnbig/cs145project/issues/2)的分支名可以是decision-tree；例如[#6](https://github.com/gqqnbig/cs145project/issues/6)的分支名可以是other-algorithms。Git的分支名可为中文，但有时候会需要在命令行操作，中文有时候不太好打或显示不出。
 
 ![](https://user-images.githubusercontent.com/614159/68702241-4fe87600-053d-11ea-81e0-3212eaf97318.png)
 在TortoiseGit创建分支
