@@ -1,0 +1,40 @@
+# 配置
+
+```
+sudo apt update
+sudo apt-get install git
+sudo apt-get install python3
+sudo apt install --yes python3-pip 
+sudo pip3 install kaggle
+python3 -m pip install sklearn
+python3 -m pip install matplotlib
+
+git config --global user.email 'gqqnb2005@gmail.com'
+git config --global user.name 'gqqnbig'
+#let git remember my password
+git config --global credential.helper cache 
+
+git clone https://github.com/magicmonty/bash-git-prompt.git ~/.bash-git-prompt --depth=1
+# follow https://github.com/magicmonty/bash-git-prompt#via-git-clone
+
+
+git clone https://gqqnbig@github.com/gqqnbig/LinuxSetup.git
+ln LinuxSetup/.vimrc .vimrc
+vim .vimrc
+mkdir .kaggle
+vim .kaggle/kaggle.json
+chmod 600 ~/.kaggle/kaggle.json
+
+git clone https://gqqnbig@github.com/gqqnbig/cs145project.git
+```
+
+# SSH公钥
+
+```
+ssh-rsa AAAAB3NzaC1yc2EAAAABJQAAAQEAhlY2vQ4E5YPKcrjdRp6+EuI7307YYLHVU4r8XlpLmkKYksr0TJkgiPjXqHqjDnUsRgE+lIOwsLL+34VI278MFigdQuyKd6w3VAwdYSvytGmpvC9R9dCC5L8KuCsV1M4w79Bjin2x9Nk5Kn31rtLQ40tb3sVQxWWEGRc7zbKhzkVhHYo5SO/84tTQhXSKDwWXW+1vy7iyi/oRr0+oCa23C/ofLOsXZhnOJ+aTiEcZZEgDvbSuY/sLE6T/B+TttB9DmabBajAB4o52VyNishV0EfZXT6qs8lhEl2iYAMu6tppAnEi4Iv5DOtZizRLBGJgokJLOPEKit/XGIAlRlKQz8w== guqq0717
+```
+
+```
+ssh-rsa AAAAB3NzaC1yc2EAAAABJQAAAQEAnfQnzFI1ZOctDW3R7RP1eDjIS+shSC661VQ+l7fvKD7Ttn3cpUY6jiE4i0ActXgkWKDlUpuTsBmFMvRXQPVHARNlMKFv1WLIrHll6CGjW62XkXBYloLUcisGkoKFXeJonXo69DEYchxZ4VV1H10dtSepU+dpU4hoaiS3VLIbB1Fbwgi3bwnWUM1e8nXjAar/emMJRncoGv9zHkIDo3zRAuXaDwwQH8EHJxuvextiQwiKwiUWmoQWz4kXWj9Pu9JTN4dcDeszQv5OmkfqZhJYzp7UJzyC1OMN8ehS4wb5TNmmdCp0h+3g1U8VDtSbTjlBj1+iigA7VG+RRg0ipnj0zw== kelly-key-01
+```
+
