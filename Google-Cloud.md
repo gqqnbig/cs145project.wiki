@@ -1,3 +1,7 @@
+[创建新的 SSH 密钥 或 找到 SSH 密钥](https://cloud.google.com/compute/docs/instances/adding-removing-ssh-keys#createsshkeys)
+
+[使用第三方工具进行连接](https://cloud.google.com/compute/docs/instances/connecting-advanced#thirdpartytools)
+
 # 配置
 
 ```
