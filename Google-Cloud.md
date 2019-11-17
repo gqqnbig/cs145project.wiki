@@ -32,6 +32,10 @@ chmod 600 ~/.kaggle/kaggle.json
 git clone https://gqqnbig@github.com/gqqnbig/cs145project.git
 ```
 
+## 安装MySQL
+
+grant all privileges  on *.* to root@'%' identified by "password";
+
 # SSH公钥
 
 ```
