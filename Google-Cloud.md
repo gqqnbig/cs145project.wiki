@@ -52,6 +52,16 @@ sudo /etc/init.d/apparmor reload
 grant all privileges  on *.* to root@'%' identified by "password";
 ```
 
+# 安装SQL Server 
+
+sudo apt-get install unixodbc unixodbc-dev
+sudo -H pip3 install pyodbc
+
+https://docs.docker.com/install/linux/docker-ce/ubuntu/
+
+sudo groupadd docker
+sudo usermod -aG docker $USER
+
 # SSH公钥
 
 ```
