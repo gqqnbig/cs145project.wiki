@@ -34,7 +34,23 @@ git clone https://gqqnbig@github.com/gqqnbig/cs145project.git
 
 ## 安装MySQL
 
+```
+pip3 install mysql-connector-python
+
+echo 'secure-file-priv=""' >> /etc/mysql/mysql.conf.d/mysqld.cnf
+sudo /etc/init.d/mysql restart
+
+sudo vim /etc/apparmor.d/usr.sbin.mysqld
+```
+add `/tmp/** rwk,`
+`/home/** r,`
+https://stackoverflow.com/a/13677611/746461
+
+```
+sudo /etc/init.d/apparmor reload
+
 grant all privileges  on *.* to root@'%' identified by "password";
+```
 
 # SSH公钥
 
