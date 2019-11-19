@@ -18,16 +18,17 @@ git config --global user.name 'gqqnbig'
 #let git remember my password
 git config --global credential.helper cache 
 
-git clone https://github.com/magicmonty/bash-git-prompt.git ~/.bash-git-prompt --depth=1
-# follow https://github.com/magicmonty/bash-git-prompt#via-git-clone
-
-
-git clone https://gqqnbig@github.com/gqqnbig/LinuxSetup.git
+git clone https://gqqnbig@github.com/gqqnbig/LinuxSetup.git --depth=1
 ln LinuxSetup/.vimrc .vimrc
 vim .vimrc
 mkdir .kaggle
 vim .kaggle/kaggle.json
 chmod 600 ~/.kaggle/kaggle.json
+
+git clone https://github.com/magicmonty/bash-git-prompt.git ~/.bash-git-prompt --depth=1
+# follow https://github.com/magicmonty/bash-git-prompt#via-git-clone
+
+
 
 git clone https://gqqnbig@github.com/gqqnbig/cs145project.git
 ```
@@ -61,6 +62,18 @@ https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
 sudo groupadd docker
 sudo usermod -aG docker $USER
+
+重新连接SSH
+
+这个是SQL Server 2014。
+
+docker run -e 'ACCEPT_EULA=Y' -e 'SA_PASSWORD=yourStrong(!)Password' -p 1433:1433 -d microsoft/mssql-server-linux
+
+不能用 https://hub.docker.com/_/microsoft-mssql-server ，2017、2019版都不支持bulk insert。
+
+User permission ADMINISTER BULK OPERATIONS is not supported on Linux at this time.
+
+
 
 # SSH公钥
 
