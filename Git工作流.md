@@ -30,6 +30,6 @@
 
 # 推送完成后
 
-推送完成后，切换到master分支，删除你刚才推送的issue分支。
+推送完成后，切换到master分支，删除你刚才推送的issue分支。删除时进行三项检查：1、当前在master分支；2、issue分支与远程issue分支对齐；3、在本地issue分支上右击，删除的是refs/heads/xxx。
 
-
+![](https://user-images.githubusercontent.com/614159/69387492-d0645080-0c7a-11ea-9521-587dd12d8bda.png)
