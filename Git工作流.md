@@ -27,3 +27,9 @@
 
 ![](https://user-images.githubusercontent.com/614159/68717226-0c046980-055b-11ea-8bef-8984054ebb18.png)
 在SmartGit推送分支
+
+# 推送完成后
+
+推送完成后，切换到master分支，删除你刚才推送的issue分支。
+
+
