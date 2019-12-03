@@ -10,8 +10,8 @@ sudo apt-get install git
 sudo apt-get install python3
 sudo apt install --yes python3-pip 
 sudo pip3 install kaggle
-python3 -m pip install sklearn
-python3 -m pip install matplotlib
+sudo python3 -m pip install sklearn
+sudo python3 -m pip install matplotlib
 
 git config --global user.email 'gqqnb2005@gmail.com'
 git config --global user.name 'gqqnbig'
