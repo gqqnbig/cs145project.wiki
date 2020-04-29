@@ -14,7 +14,7 @@ sudo python3 -m pip install sklearn
 sudo python3 -m pip install matplotlib
 
 git config --global user.email 'gqqnb2005@gmail.com'
-git config --global user.name 'gqqnbig'
+git config --global user.name 'QQ喵'
 #let git remember my password
 git config --global credential.helper cache 
 
