@@ -6,9 +6,9 @@
 
 ```
 sudo apt update
-sudo apt-get install git
-sudo apt-get install python3
-sudo apt install --yes python3-pip 
+sudo apt-get install --yes git
+sudo apt-get install --yes python3
+sudo apt-get install --yes python3-pip 
 sudo pip3 install kaggle
 sudo python3 -m pip install sklearn
 sudo python3 -m pip install matplotlib
